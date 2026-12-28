@@ -38,7 +38,7 @@ await save('header',1280,420,t=>{
     const fill=px?shades[Math.min(6,Math.floor(px[(y*40+x)*px.length/1600]/37))]:(head||body?t.s[3]:t.s[0]);
     o+=R(40+x*8.5,40+y*8.5,7.5,7.5,fill,(x+y)*.02);
   }
-  const contact=[C.location,C.email,C.showPhone&&C.phone,C.github.replace('https://',''),C.linkedin.replace('https://www.','').replace(/\/$/,'')].filter(Boolean);
+  const contact=[C.email,C.showPhone&&C.phone].filter(Boolean);
   return o+pixel(C.header,440,70,11,t.s[3])+T(440,200,C.title,t.text,30)+T(440,232,C.role,t.muted,17)+lines(440,285,contact,t.muted,16,26);
 });
 await save('about',1280,470,t=>{
