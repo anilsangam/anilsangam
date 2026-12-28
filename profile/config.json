@@ -1,0 +1,191 @@
+{
+ "user": "anilsangam",
+ "name": "Anil Sangam",
+ "header": "ANIL SANGAM",
+ "title": "SOFTWARE ENGINEER",
+ "role": "Full-Stack Developer | MERN Stack Developer | Backend Developer",
+ "location": "Bhopal, Madhya Pradesh, India",
+ "email": "asangam012@gmail.com",
+ "phone": "+91 6207314168",
+ "showPhone": false,
+ "linkedin": "https://www.linkedin.com/in/anil-sangam-019aa3386/",
+ "github": "https://github.com/anilsangam",
+ "summary": "Full-Stack Developer experienced in building web and mobile applications using React, React Native, Node.js, Express.js, and MongoDB. Skilled in REST API development, database management, and responsive UI development, with a focus on delivering reliable and scalable software solutions.",
+ "commits": [
+  {
+   "date": "",
+   "msg": "Building and improving real-world web and mobile applications."
+  },
+  {
+   "date": "",
+   "msg": "Working with backend architecture, REST APIs and scalable database solutions."
+  },
+  {
+   "date": "",
+   "msg": "Developed and deployed web applications and contributed to mobile application development."
+  },
+  {
+   "date": "",
+   "msg": "Started my software development journey through web development and backend engineering."
+  }
+ ],
+ "education": [
+  "B.Tech in Computer Science & Engineering",
+  "Prestige Institute of Management and Research, Bhopal",
+  "Expected 2027, CGPA 7.42/10"
+ ],
+ "experience": [
+  "Backend Developer & Team Leader, RIDTech.in",
+  "January 2026 – Present",
+  "Intern → Full-Time Employee",
+  "",
+  "Developed REST APIs with Node.js, Express.js and MongoDB for Apna Naukari."
+ ],
+ "skills": [
+  [
+   "Python",
+   "python"
+  ],
+  [
+   "JavaScript",
+   "javascript"
+  ],
+  [
+   "TypeScript",
+   "typescript"
+  ],
+  [
+   "React.js",
+   "react"
+  ],
+  [
+   "React Native",
+   "react"
+  ],
+  [
+   "Node.js",
+   "nodedotjs"
+  ],
+  [
+   "Express.js",
+   "express"
+  ],
+  [
+   "REST APIs",
+   ""
+  ],
+  [
+   "JWT",
+   "jsonwebtokens"
+  ],
+  [
+   "MongoDB",
+   "mongodb"
+  ],
+  [
+   "Mongoose",
+   "mongoose"
+  ],
+  [
+   "Firebase",
+   "firebase"
+  ],
+  [
+   "Git",
+   "git"
+  ],
+  [
+   "Postman",
+   "postman"
+  ],
+  [
+   "EJS",
+   "ejs"
+  ],
+  [
+   "Expo",
+   "expo"
+  ]
+ ],
+ "soft": "",
+ "projects": [
+  {
+   "enabled": true,
+   "name": "RIDTech.in & Apna Naukari",
+   "desc": "Backend Developer & Team Leader. REST APIs for user management, job listings and applications.",
+   "lang": "JavaScript",
+   "tags": "Node.js, Express.js, MongoDB, REST APIs",
+   "live": "https://www.ridtech.in/nokari/",
+   "repo": ""
+  },
+  {
+   "enabled": true,
+   "name": "Political Party Management",
+   "desc": "Backend and React Native Developer. Web and Android apps integrated with backend APIs.",
+   "lang": "JavaScript",
+   "tags": "React.js, React Native, Node.js, Express.js, MongoDB, REST APIs",
+   "live": "https://vippartyin.onrender.com/",
+   "repo": ""
+  },
+  {
+   "enabled": true,
+   "name": "Nishad Aarakshan Sankalp",
+   "desc": "Full-Stack Developer. Responsive website with news, video, gallery and content management.",
+   "lang": "JavaScript",
+   "tags": "Node.js, Express.js, MongoDB, EJS",
+   "live": "https://nishadaarakshansankalp.com/",
+   "repo": "https://github.com/Deepakkumarsah25/nishadyatra"
+  },
+  {
+   "enabled": false,
+   "name": "TruckBez",
+   "desc": "Logistics application: mobile development, backend API integration and transport workflows.",
+   "lang": "JavaScript",
+   "tags": "React Native, Expo, Node.js, REST APIs",
+   "live": "https://truckbez.com/",
+   "repo": ""
+  }
+ ],
+ "seconds": 12,
+ "themes": {
+  "light": {
+   "bg": "#FBF3EC",
+   "border": "#EAD3CC",
+   "text": "#1E0B0C",
+   "muted": "#7A5E5A",
+   "s": [
+    "#F1E2DD",
+    "#F7C6BF",
+    "#F08A80",
+    "#E1141A",
+    "#9A0B10"
+   ]
+  },
+  "dark": {
+   "bg": "#140A0B",
+   "border": "#2E1A1C",
+   "text": "#FBF3EC",
+   "muted": "#A98F8B",
+   "s": [
+    "#24100F",
+    "#5A0D12",
+    "#9A1218",
+    "#E1141A",
+    "#FF5A5E"
+   ]
+  }
+ },
+ "show": [
+  "header",
+  "about",
+  "career",
+  "stack",
+  "stats",
+  "languages",
+  "streak",
+  "projects",
+  "project",
+  "social",
+  "footer"
+ ]
+}
