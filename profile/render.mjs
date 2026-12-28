@@ -28,15 +28,17 @@ async function save(name,w,h,draw){
 }
 await rm(at('cards/'),{recursive:true,force:true});await mkdir(at('cards/'),{recursive:true});
 
+const N=68;
 let px=null;
-try{await access(at('assets/avatar.jpg'));px=await sharp(fileURLToPath(at('assets/avatar.jpg'))).rotate().resize(40,40,{fit:'cover',position:'attention'}).greyscale().normalise().raw().toBuffer()}catch(e){if(e.code!=='ENOENT')console.warn('Avatar skipped:',e.message)}
+try{await access(at('assets/avatar.jpg'));const img=sharp(fileURLToPath(at('assets/avatar.jpg'))).rotate(),m=await img.metadata(),s=Math.round(Math.min(m.width,m.height)*.46);px=await img.extract({left:Math.max(0,Math.round((m.width-s)/2)),top:Math.max(0,Math.round(m.height*.05)),width:s,height:s}).resize(N,N,{fit:'cover'}).greyscale().normalise().raw().toBuffer()}catch(e){if(e.code!=='ENOENT')console.warn('Avatar skipped:',e.message)}
 await save('header',1280,420,t=>{
   const shades=[t.s[4],'#7A0A10',t.s[3],'#F04A4E',t.s[2],t.s[1],t.s[0]];
+  const g=px?N:40,step=340/g,sz=px?step*.86:7.5;
   let o='';
-  for(let y=0;y<40;y++)for(let x=0;x<40;x++){
+  for(let y=0;y<g;y++)for(let x=0;x<g;x++){
     const head=(x-19.5)**2+(y-14)**2<64, body=y>24&&(x-19.5)**2/196+(y-38)**2/190<1;
-    const fill=px?shades[Math.min(6,Math.floor(px[(y*40+x)*px.length/1600]/37))]:(head||body?t.s[3]:t.s[0]);
-    o+=R(40+x*8.5,40+y*8.5,7.5,7.5,fill,(x+y)*.02);
+    const fill=px?shades[Math.min(6,Math.floor(px[(y*g+x)*px.length/(g*g)]/37))]:(head||body?t.s[3]:t.s[0]);
+    o+=R(40+x*step,40+y*step,sz,sz,fill,(x+y)*(px?.012:.02));
   }
   const contact=[C.email,C.showPhone&&C.phone].filter(Boolean);
   return o+pixel(C.header,440,70,11,t.s[3])+T(440,200,C.title,t.text,30)+T(440,232,C.role,t.muted,17)+lines(440,285,contact,t.muted,16,26);
